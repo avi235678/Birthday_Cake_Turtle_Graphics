@@ -55,6 +55,12 @@ If you like this project, please give it a ⭐ Star!
 
 Keep Learning, Keep Coding! ❤️
 
+## 🎁 Birthday Message
+
+Celebrate every moment with joy, love, and happiness!
+
+**Make Every Birthday Special! 🎂**
+
 👩‍💻 Author
 
 Shubhangi Salunke
